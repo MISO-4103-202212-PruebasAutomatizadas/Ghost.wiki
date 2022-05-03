@@ -1,0 +1,24 @@
+## Equipo
+
+| Apellidos | Nombres | Correo @uniandes |
+| --------- | ------- | ---------------- |
+| Morales | Edinson |  | 
+| Lugo Quimbayo | Ronald Augusto | r.lugoq@uniandes.edu.co | 
+| Ballesteros Muñoz | Juan Sebastian | j.ballesterosm@uniandes.edu.co |
+| Brache | Rafael |  |
+
+## Pros y contra de Kraken
+
+| Pros | Contra |
+| --------- | ------- |
+|  |  |
+|  |  |
+|  |  |
+
+## Pros y contra de <<segunda herramienta>>
+
+| Pros | Contra |
+| --------- | ------- |
+|  |  |
+|  |  |
+|  |  |

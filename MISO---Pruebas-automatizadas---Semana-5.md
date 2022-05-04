@@ -5,7 +5,7 @@
 | Morales | Edinson |  | 
 | Lugo Quimbayo | Ronald Augusto | r.lugoq@uniandes.edu.co | 
 | Ballesteros Muñoz | Juan Sebastian | j.ballesterosm@uniandes.edu.co |
-| Brache | Rafael |  |
+| Brache | Rafael | r.brache@uniandes.edu.co |
 
 ## Pros y contra de Kraken
 

@@ -2,7 +2,7 @@
 
 | Apellidos | Nombres | Correo @uniandes |
 | --------- | ------- | ---------------- |
-| Morales | Edinson |  | 
+| Morales | Edinson | e.morales@uniandes.edu.co  | 
 | Lugo Quimbayo | Ronald Augusto | r.lugoq@uniandes.edu.co | 
 | Ballesteros Muñoz | Juan Sebastian | j.ballesterosm@uniandes.edu.co |
 | Brache | Rafael | r.brache@uniandes.edu.co |

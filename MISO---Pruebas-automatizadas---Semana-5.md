@@ -11,8 +11,8 @@
 
 | Pros | Contra |
 | --------- | ------- |
-|  |  |
-|  |  |
+| Intuitivo/fácil de enterder las pruebas que se realizan | Setup muy manual |
+| Simulación de pruebas con lógica | Se necesita instalaciones que psiblemente no se utilicen |
 |  |  |
 
 ## Pros y contra de <<segunda herramienta>>

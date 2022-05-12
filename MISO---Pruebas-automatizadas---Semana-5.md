@@ -13,15 +13,12 @@
 | --------- | ------- |
 | Intuitivo/fácil de enterder las pruebas que se realizan | Setup muy manual |
 | Simulación de pruebas con lógica | Se necesita instalaciones que psiblemente no se utilicen |
-|- La funcionalidad signaling es muy útil para simular escenarios sincronizados con más de un usuario|  - El manejo de excepciones no es tan claro en algunos casos como en casos de comillas erradas|
-|  - El formato del reporte es muy útil, intuitivo y usable|  - La implementación de escenarios paralelos que se hablan entre si, genera un trade-off respecto al principio del patrón `Given-When-Then` que sugiere que cada escenario debe ser independiente, es decir, no debe depender de la ejecución de otro escenario|
-|  - Las imágenes generadas generalmente son acordes al step correspondiente (pocas imágenes en blanco o erradas)|  - Los `Step` no soportan `expect`de manera nativa. Conceptualmente frente al manejo de `Given-When-Then` es mucho más claro el manejo de expect o asserts, que indiquen explíctamente el cumplimiento de la prueba|
-|  - El soporte del patrón `Given-When-Then` es muy útil desde la perspectiva de pruebas E2E y la comunicación con los stakeholders|  - No se observó soporte nativo para las `Page objects`|
-|  - La implementación del patrón `Page objects` fue relativamente sencilla||
-|  - El soporte de eventos como waitForDisplayed reduce la ocurrencia de eventos aleatorios como tiempo de respuesta, carga alta, entre otros, que afectan la estabilidad en la ejecución de las pruebas|  - El setup de las pruebas es muy manual|
-||  - Se necesitan instalaciones que posiblemente no se utilicen|
-|||
-|||
+| La funcionalidad signaling es muy útil para simular escenarios sincronizados con más de un usuario | El manejo de excepciones no es tan claro en algunos casos como en casos de comillas erradas |
+| El formato del reporte es muy útil, intuitivo y usable|  - La implementación de escenarios paralelos que se hablan entre si, genera un trade-off respecto al principio del patrón `Given-When-Then` que sugiere que cada escenario debe ser independiente, es decir, no debe depender de la ejecución de otro escenario|
+| Las imágenes generadas generalmente son acordes al step correspondiente (pocas imágenes en blanco o erradas) | Los `Step` no soportan `expect`de manera nativa. Conceptualmente frente al manejo de `Given-When-Then` es mucho más claro el manejo de expect o asserts, que indiquen explíctamente el cumplimiento de la prueba|
+| El soporte del patrón `Given-When-Then` es muy útil desde la perspectiva de pruebas E2E y la comunicación con los stakeholders| No se observó soporte nativo para las `Page objects` |
+| La implementación del patrón `Page objects` fue relativamente sencilla||
+| El soporte de eventos como waitForDisplayed reduce la ocurrencia de eventos aleatorios como tiempo de respuesta, carga alta, entre otros, que afectan la estabilidad en la ejecución de las pruebas | El setup de las pruebas es muy manual | Se necesitan instalaciones que posiblemente no se utilicen|
 
 
 ## Pros y contra de <<segunda herramienta>>

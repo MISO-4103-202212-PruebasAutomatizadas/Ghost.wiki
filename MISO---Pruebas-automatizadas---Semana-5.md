@@ -22,7 +22,7 @@
 ||  El consumo y carga de recursos de la máquina al momento de ejecutar las pruebas, afecta significativamente el resultado de las pruebas, generando falsos positivos en el sentido que arroja errores porque no encuentra un elemento, pero en realidad si lo carga, solo que tardó más del timeout |
 || Se necesitan instalaciones que posiblemente no se utilicen |
 
-## Pros y contra de <<segunda herramienta>>
+## Pros y contra de Playwright
 
 | Pros | Contra |
 | --------- | ------- |

@@ -26,6 +26,10 @@
 
 | Pros | Contra |
 | --------- | ------- |
-|  |  |
-|  |  |
-|  |  |
+| Nivel de detalle en la simulación de eventos reales que realizaría un usuario, como en el caso de type, que simula la digitación, más que solo colocar un dato en un campo | Bajo el manejo actual (index.js), no hay un soporte claro al patrón `Given-When-Then` |
+| La generación de imágenes es bastante consistente y útil | Al manejar todos los escenarios en el index.js, dificulta la lectura, entendimiento, modificación y ejecución independiente de los mismos |
+| Simulación de keyboard, que permitió agregar funcionalidades como presionar un Tab | Ausencia per se de reportes útiles para seguimiento o para un stakeholder |
+| El manejo asíncrono de eventos es muy útil para reducir los tiempos muertos y aprovechar al máximo el recurso de máquina disponible | Ausencia por default de mensajes en pantalla que indiquen el flujo de las ejecuciones | 
+| Se pueden ejecutar test en paralelo |
+| El setup de la herramienta es simple |
+| Capacidad de hacer test en diferentes browsers |

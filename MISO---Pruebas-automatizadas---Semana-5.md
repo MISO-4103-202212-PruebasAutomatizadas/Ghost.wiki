@@ -19,7 +19,8 @@
 | El soporte del patrón `Given-When-Then` es muy útil desde la perspectiva de pruebas E2E y la comunicación con los stakeholders| No se observó soporte nativo para las `Page objects` |
 | La implementación del patrón `Page objects` fue relativamente sencilla| El proceso de instalación en windows fue bastante complicado |
 | El soporte de eventos como waitForDisplayed reduce la ocurrencia de eventos aleatorios como tiempo de respuesta, carga alta, entre otros, que afectan la estabilidad en la ejecución de las pruebas | El setup de las pruebas es muy manual | Se necesitan instalaciones que posiblemente no se utilicen|
-
+||  El consumo y carga de recursos de la máquina al momento de ejecutar las pruebas, afecta significativamente el resultado de las pruebas, generando falsos positivos en el sentido que arroja errores porque no encuentra un elemento, pero en realidad si lo carga, solo que tardó más del timeout |
+|| Se necesitan instalaciones que posiblemente no se utilicen |
 
 ## Pros y contra de <<segunda herramienta>>
 
